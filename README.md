@@ -1,19 +1,26 @@
-## 📌 Work Log
+# 🧠 Monthly Worklog
 
-### 🔹 Summary of Work
-Over the past month, I worked on small educational projects focusing on **TypeScript**, **SCSS/SASS**, and some **JavaScript** fundamentals. These projects helped me practice writing cleaner, structured code while experimenting with modern styling approaches.
+## 📅 Summary
+This month, I focused on improving my understanding of **Next.js** and **React**—particularly in using **useState**, **useEffect**, and other essential hooks.  
+I explored how APIs integrate within a Next.js application, including generating and managing API keys for secure communication between the frontend and backend.
 
-### 🔹 Achievements
-- Completed multiple mini-projects demonstrating TypeScript interfaces, types, and flexibility in object structures.  
-- Built reusable style components with **SASS/SCSS** using mixins, variables, and nesting.  
-- Strengthened core JavaScript knowledge while connecting it with TypeScript for type safety.
+## 🏆 Achievements
+- Built small Next.js demo projects using **TypeScript**, **Tailwind CSS**, and **ESLint**.
+- Practiced dynamic routing and data fetching using `getServerSideProps` and `getStaticProps`.
+- Successfully integrated a public API and displayed fetched data dynamically.
+- Improved my debugging and component-structuring skills in React.
 
-### 🔹 Learnings from Challenges
-- Initially struggled with configuring **SCSS/SASS** properly in project setups, but learned to fix build errors and manage file structure more effectively.  
-- Faced challenges with **TypeScript type flexibility** (extending interfaces, adding dynamic properties), but found practical solutions through union types and index signatures.  
-- Realized the importance of consistent project structure for maintainability.
+## 💡 Learnings from Challenges
+- Faced issues with environment variables and API key management — learned how to safely store and load them using `.env.local`.
+- Initially struggled with re-rendering loops when using hooks — learned to manage dependencies properly in **useEffect**.
+- Gained a deeper understanding of how **client-side** vs **server-side** rendering works in Next.js.
 
-### 🔹 Monthly Highlights
-- Gained hands-on experience across multiple technologies rather than focusing on one.  
-- Improved debugging workflow and confidence in solving setup/config issues.  
-- Built a stronger foundation in **front-end best practices** that I can apply to larger projects.  
+## 🌟 Monthly Highlights
+- Enhanced my comfort level working with **Next.js app architecture**.
+- Built a stronger foundation in **React hooks and state management**.
+- Started experimenting with **API integrations** and **data visualization**.
+- Laid the groundwork for more complex full-stack projects moving forward.
+
+---
+
+_This worklog reflects my continuous journey in mastering modern web development with Next.js and React._
